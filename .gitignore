@@ -1,0 +1,7 @@
+# Compiled binaries
+ProcessBeacon
+*.app/
+.DS_Store
+*.o
+*.swp
+*~
