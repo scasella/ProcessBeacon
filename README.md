@@ -6,7 +6,7 @@ Monitor long-running terminal processes from your macOS menu bar. Get notified w
 
 ## Why
 
-You start a `cargo build` or `npm test` that takes 10 minutes, switch to another task, and forget to check. ProcessBeacon watches any process you care about and sends a macOS notification when it exits — no more Alt-Tabbing back to check.
+I start a `cargo build` or `npm test` that takes 10 minutes, switch to something else, and forget to check. ProcessBeacon watches any process I care about and sends a macOS notification when it exits. No more Alt-Tabbing back to check if the build finished.
 
 ## Features
 
